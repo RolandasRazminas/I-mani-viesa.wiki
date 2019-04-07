@@ -1,1 +1,1 @@
-PRojekto schema.
+Projekto schema.
