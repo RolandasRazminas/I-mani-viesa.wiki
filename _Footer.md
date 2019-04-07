@@ -1,0 +1,1 @@
+![](file:///C:/Users/pc/Desktop/projekto_schema.png)
